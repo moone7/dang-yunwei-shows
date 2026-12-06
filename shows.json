@@ -2,9 +2,21 @@
   "artist": "党韫葳",
   "artist_id": 1538,
   "source": "https://y.saoju.net/yyj/artist/1538/show",
-  "updated_at": "2026-12-05",
-  "total": 367,
+  "updated_at": "2026-12-06",
+  "total": 368,
   "shows": [
+    {
+      "date": "2026-12-05",
+      "time": "19:30",
+      "musical": "女巫",
+      "musical_id": 437,
+      "role": "ELSPETH",
+      "city": "天津",
+      "city_id": 8,
+      "stage": "天津大剧院歌剧厅",
+      "stage_id": 98,
+      "datetime": "2026-12-05T19:30"
+    },
     {
       "date": "2026-12-04",
       "time": "19:30",
