@@ -2,7 +2,7 @@
   "artist": "党韫葳",
   "artist_id": 1538,
   "source": "https://y.saoju.net/yyj/artist/1538/show",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "total": 368,
   "shows": [
     {
@@ -3672,7 +3672,7 @@
       "role": "阿洛伊西亚·韦伯",
       "city": "上海",
       "city_id": 1,
-      "stage": "上海大剧院大剧场",
+      "stage": "上海大剧院剧场",
       "stage_id": 21,
       "datetime": "2023-12-09T19:30"
     },
@@ -3684,7 +3684,7 @@
       "role": "阿洛伊西亚·韦伯",
       "city": "上海",
       "city_id": 1,
-      "stage": "上海大剧院大剧场",
+      "stage": "上海大剧院剧场",
       "stage_id": 21,
       "datetime": "2023-12-08T19:30"
     },
@@ -3696,7 +3696,7 @@
       "role": "阿洛伊西亚·韦伯",
       "city": "上海",
       "city_id": 1,
-      "stage": "上海大剧院大剧场",
+      "stage": "上海大剧院剧场",
       "stage_id": 21,
       "datetime": "2023-12-06T19:30"
     },
@@ -3708,7 +3708,7 @@
       "role": "阿洛伊西亚·韦伯",
       "city": "上海",
       "city_id": 1,
-      "stage": "上海大剧院大剧场",
+      "stage": "上海大剧院剧场",
       "stage_id": 21,
       "datetime": "2023-12-03T19:30"
     },
@@ -3720,7 +3720,7 @@
       "role": "阿洛伊西亚·韦伯",
       "city": "上海",
       "city_id": 1,
-      "stage": "上海大剧院大剧场",
+      "stage": "上海大剧院剧场",
       "stage_id": 21,
       "datetime": "2023-12-02T19:30"
     },
@@ -3732,7 +3732,7 @@
       "role": "阿洛伊西亚·韦伯",
       "city": "上海",
       "city_id": 1,
-      "stage": "上海大剧院大剧场",
+      "stage": "上海大剧院剧场",
       "stage_id": 21,
       "datetime": "2023-12-01T19:30"
     },
