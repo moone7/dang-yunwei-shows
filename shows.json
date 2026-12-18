@@ -2,9 +2,21 @@
   "artist": "党韫葳",
   "artist_id": 1538,
   "source": "https://y.saoju.net/yyj/artist/1538/show",
-  "updated_at": "2026-12-18",
-  "total": 368,
+  "updated_at": "2026-12-19",
+  "total": 369,
   "shows": [
+    {
+      "date": "2026-12-18",
+      "time": "19:30",
+      "musical": "星空与半棵树",
+      "musical_id": 554,
+      "role": "杨艳梅",
+      "city": "北京",
+      "city_id": 3,
+      "stage": "天桥艺术中心大剧场",
+      "stage_id": 26,
+      "datetime": "2026-12-18T19:30"
+    },
     {
       "date": "2026-12-05",
       "time": "19:30",
